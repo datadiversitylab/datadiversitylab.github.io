@@ -1,5 +1,5 @@
 ---
-publicationTitle: "Elaphopsocoides, a new genus of Psocidae (Psocodea:
+publicationTitle: "*Elaphopsocoides*, a new genus of Psocidae (Psocodea:
   ’Psocoptera’) from Valle del Cauca, Colombia"
 publicationAuthor: Cristian Román-Palacios, Alfonso Neri García Aldrete, and
   Ranulfo Gonzalez-Obando
