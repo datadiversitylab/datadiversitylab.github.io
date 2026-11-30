@@ -1,5 +1,6 @@
 ---
 memberName: Sarah Gonzalez-Coffin
+pronouns: she/her
 memberDate: "2026"
 memberDateEnd: ""
 memberBio: "Postdoctoral Fellow, Lovejoy Center for Bridging Biodiversity,
@@ -14,6 +15,7 @@ tags:
   - Postdoc
 linkedin: https://www.linkedin.com/in/sarahgonzalezcoffin/
 email: gonzalezcoffin@arizona.edu
+orcid: https://orcid.org/0009-0009-2090-7383
 link: https://sarahgonzalezcoffin.com/
 resume: /assets/documents/our-team/cv_gonzalezcoffin_2026.09.25-1-.pdf
 image: /assets/images/our-team/sgc_2026.jpeg
