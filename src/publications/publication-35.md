@@ -1,14 +1,15 @@
 ---
-publicationTitle: "The genus Elaphopsocus Roesler (Psocodea:’Psocoptera’:
+publicationTitle: "The genus *Elaphopsocus* Roesler (Psocodea:’Psocoptera’:
   Psocidae) with six new species from Brazil and Colombia"
 publicationAuthor: Cristian Román-Palacios, Ranulfo Gonzalez Obando, and Alfonso
   Neri Garcia Aldrete
 publicationDate: 2015
 publicationType: Zootaxa
-publicationAbstract: Six new species of Elaphopsocus Roesler from Brazil and
+publicationAbstract: Six new species of *Elaphopsocus* Roesler from Brazil and
   Colombia are described and illustrated. Revised generic diagnoses are provided
-  for Elaphopsocoides and Elaphopsocus; based on the structure of the male
-  hypandrium and phallosome three species groups are recognized in Elaphopsocus.
+  for *Elaphopsocoides* and *Elaphopsocus*; based on the structure of the male
+  hypandrium and phallosome three species groups are recognized in
+  *Elaphopsocus*.
 tags:
   - Biodiversity
 image: /assets/images/publications/thegenuselaphopsocusroesler.jpg
