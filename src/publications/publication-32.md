@@ -1,11 +1,11 @@
 ---
 publicationTitle: "Uncovering the diversity of the neotropical genus
-  Elaphopsocus (‘Psocoptera’: Psocidae: Amphigerontiinae): from one to ten
+  *Elaphopsocus* (‘Psocoptera’: Psocidae: Amphigerontiinae): from one to ten
   species"
 publicationAuthor: Cristian Román-Palacios, Ranulfo Obando-Gonzalez, and Alfonso Neri Aldrete
 publicationDate: 2016
 publicationType: Zootaxa
-publicationAbstract: For 75 years, the genus Elaphopsocus was considered a
+publicationAbstract: For 75 years, the genus *Elaphopsocus* was considered a
   monotypic lineage of neotropical psocids. As a result of recent work in South
   America, this genus presently includes seven species from Brazil and Colombia.
   We here describe three new species from the East Colombian high Andes.
