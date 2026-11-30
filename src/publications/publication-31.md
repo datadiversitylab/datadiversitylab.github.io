@@ -1,6 +1,6 @@
 ---
-publicationTitle: "Historical biogeography of Thyrsophorini psocids and
-  description of a new Neotropical species of Thyrsopsocopsis (Psocodea:
+publicationTitle: "Historical biogeography of *Thyrsophorini psocids* and
+  description of a new Neotropical species of *Thyrsopsocopsis* (Psocodea:
   Psocomorpha: Psocidae)"
 publicationAuthor: Cristian Román-Palacios, Alfonso Neri García-Aldrete, and
   Ranulfo Gonzalez Obando
