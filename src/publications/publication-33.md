@@ -1,13 +1,13 @@
 ---
-publicationTitle: "A new Neotropical genus of Blastini (Psocodea: ’Psocoptera’:
-  Psocidae: Amphigerontiinae)"
+publicationTitle: "A new Neotropical genus of *Blastini* (Psocodea:
+  ’Psocoptera’: Psocidae: Amphigerontiinae)"
 publicationAuthor: Cristian Román-Palacios and Alfonso N. García Aldrete
 publicationDate: 2015
 publicationType: Zootaxa
-publicationAbstract: "A monotypic genus of Psocidae (Amphigerontiinae: Blastini)
-  from Santiago de Cali, Colombia, is here described and illustrated. It differs
-  from Chaetopsocidus Badonnel, from the Páramo de Monserrate, near Bogotá, in
-  having setae on the forewing veins."
+publicationAbstract: "A monotypic genus of *Psocidae* (Amphigerontiinae:
+  Blastini) from Santiago de Cali, Colombia, is here described and illustrated.
+  It differs from *Chaetopsocidus* Badonnel, from the Páramo de Monserrate, near
+  Bogotá, in having setae on the forewing veins."
 tags:
   - Biodiversity
 image: /assets/images/publications/anewneotropicalgenusofblastini.jpg
