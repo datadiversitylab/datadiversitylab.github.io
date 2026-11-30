@@ -1,5 +1,6 @@
 ---
 memberName: Julia Dias
+pronouns: she/her
 memberDate: August 2026
 memberDateEnd: ""
 memberBio: "Julia is a first-year PhD student. Her research involves using
