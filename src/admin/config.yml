@@ -883,7 +883,8 @@ collections:
                 name: 'gallery'
                 widget: 'list'
                 required: false
-                field: { label: 'Photo', name: 'image', widget: 'image' }
+                field:
+                  - { label: 'Photo', name: 'image', widget: 'image' }
       - label: 'Team'
         name: 'team'
         file: 'src/_data/macrodataTeam.json'
