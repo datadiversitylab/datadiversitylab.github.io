@@ -12,6 +12,8 @@ tags:
 linkedin: https://www.linkedin.com/in/daniel-mckinney-mcnair/
 email: dmcnair@arizona.edu
 github: mckinneymcnair
+scholar: https://scholar.google.com/citations?user=zF9BM2IAAAAJ&hl=en
+orcid: https://orcid.org/0000-0003-1074-2406
 link: https://www.inaturalist.org/people/danielmcnair
 resume: /assets/documents/our-team/daniel-mcnair-cv-updated-11.5.2026-.pdf
 image: /assets/images/our-team/daniel-updated-headshot.png
