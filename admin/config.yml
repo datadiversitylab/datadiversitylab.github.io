@@ -883,7 +883,7 @@ collections:
                 name: 'gallery'
                 widget: 'list'
                 required: false
-                field:
+                fields:
                   - { label: 'Photo', name: 'image', widget: 'image' }
       - label: 'Team'
         name: 'team'
