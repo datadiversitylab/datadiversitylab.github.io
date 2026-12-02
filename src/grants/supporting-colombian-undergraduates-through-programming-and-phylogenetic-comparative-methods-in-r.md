@@ -1,8 +1,12 @@
 ---
 grantName: "Supporting Colombian Undergraduates through Programming and
   Phylogenetic Comparative Methods in R "
-grantYears: 2024-2026
+startYear: 2025
+endYear: 2027
 pi: Cristian Román-Palacios
+team:
+  - Katherine Pérez
+  - Natalia Ramírez
 grantAmount: $99,423
 grantDesc: This project seeks to equip Colombian Biology students and
   researchers with fundamental computational  tools in programming and
@@ -27,14 +31,12 @@ grantDesc: This project seeks to equip Colombian Biology students and
   unique opportunity to enhance the research in biology while fostering a
   generation of well- equipped scientists in the Global South who can navigate
   and shape the future of our field.
-team:
-  - Katherine Pérez
-  - Natalia Ramírez
-link: /macrodata/
 tags:
-  - NatGeo
+  - National Geographic Society
+link: /macrodata/
 image: /assets/images/grants/natgeo-grant-image.jpeg
 topics:
   - People
   - Data Science
+grantYears: 2024-2026
 ---
