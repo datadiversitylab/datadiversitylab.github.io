@@ -15,7 +15,9 @@ tags:
   - Postdoc
 linkedin: https://www.linkedin.com/in/sarahgonzalezcoffin/
 email: gonzalezcoffin@arizona.edu
+scholar: https://scholar.google.com/citations?user=tfXpMh0AAAAJ&hl=en
 orcid: https://orcid.org/0009-0009-2090-7383
+bluesky: sgonzalezcoffin.bsky.social
 link: https://sarahgonzalezcoffin.com/
 resume: /assets/documents/our-team/cv_gonzalezcoffin_2026.09.25-1-.pdf
 image: /assets/images/our-team/sgc_2026.jpeg
