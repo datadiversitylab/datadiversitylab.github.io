@@ -8,7 +8,7 @@ meetings:
     ledBy: Cristian
     activity: Initial meeting
     kind: Introduction to the lab
-  - date: 2027-01-15
+  - date: 2027-01-22
     ledBy: Kiran
     activity: Bibliometric analysis
     kind: Research talk
@@ -19,9 +19,13 @@ meetings:
       Computational Biology, 20(1), e1011767.
     kind: Journal club
     link: https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1011767
-    date: 2027-01-22
+    date: 2027-01-15
   - date: 2027-01-29
     ledBy: Cristian and Andrea Thomer
     activity: Joint Lab meeting (DDL + Thomer lab)
     kind: Collaboration
+  - date: 2027-02-05
+    ledBy: Michael
+    activity: Updates on PhD thesis
+    kind: Research talk
 ---
