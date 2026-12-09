@@ -25,7 +25,7 @@ meetings:
     activity: Joint Lab meeting (DDL + Thomer lab)
     kind: Collaboration
   - date: 2027-02-05
-    ledBy: Michael
+    ledBy: MD
     activity: Updates on PhD thesis
     kind: Research talk
 ---
