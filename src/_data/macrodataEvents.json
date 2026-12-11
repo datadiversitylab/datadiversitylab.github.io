@@ -17,6 +17,12 @@
         },
         {
           "image": "/assets/images/macrodata/lasalle-2.jpg"
+        },
+        {
+          "image": "/assets/images/uploads/dscf1010.jpg_compressed.jpeg"
+        },
+        {
+          "image": "/assets/images/uploads/dscf1025.jpg_compressed.jpeg"
         }
       ],
       "status": "completado",
@@ -45,6 +51,12 @@
         },
         {
           "image": "/assets/images/macrodata/atlantico-2.jpg"
+        },
+        {
+          "image": "/assets/images/uploads/dscf1382.jpg_compressed.jpeg"
+        },
+        {
+          "image": "/assets/images/uploads/dscf1433.jpg_compressed.jpeg"
         }
       ],
       "status": "completado",
@@ -62,7 +74,20 @@
       "name": "Universidad de Nariño",
       "selection": "Octubre 15, 2026",
       "photo": "/assets/images/uploads/macrodata_pasto.jpg",
-      "gallery": [],
+      "gallery": [
+        {
+          "image": "/assets/images/uploads/dscf1019.jpg_compressed.jpeg"
+        },
+        {
+          "image": "/assets/images/uploads/dscf1004.jpg_compressed.jpeg"
+        },
+        {
+          "image": "/assets/images/uploads/dscf1007.jpg_compressed.jpeg"
+        },
+        {
+          "image": "/assets/images/uploads/dscf1008.jpg_compressed.jpeg"
+        }
+      ],
       "status": "completado",
       "region": "Sur andino",
       "deadline": "Septiembre 30, 2026",
