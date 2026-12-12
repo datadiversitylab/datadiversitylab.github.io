@@ -1,5 +1,5 @@
 {
-  "intro": "We read every message. Write to us about research, collaboration, press or a visit.",
+  "intro": "Feel free to reach out to chat about our research, potential collaborations, press releases or even to schedule a visit.",
   "email": "cromanpa@arizona.edu",
   "topics": [
     {
@@ -12,7 +12,7 @@
     },
     {
       "title": "Collaboration",
-      "text": "Interested in working with the lab? Tell us about your idea.",
+      "text": "Interested in working with the lab? Tell us about your idea or reach out to ask what's available in the lab.",
       "subject": "Collaboration",
       "action": "Propose a project",
       "pageLink": "",
