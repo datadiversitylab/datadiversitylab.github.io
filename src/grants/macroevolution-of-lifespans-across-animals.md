@@ -1,8 +1,11 @@
 ---
 grantName: Macroevolution Of Lifespans Across Animals
-grantYears: "2024"
+startYear: 2024
+endYear: 2025
 pi: Cristian Román-Palacios
 copi:
+  - Kiran Basava
+team:
   - Kiran Basava
 grantAmount: $15,000
 grantDesc: Decades of research have uncovered extensive variation in lifespans
@@ -38,4 +41,5 @@ tags:
 image: /assets/images/grants/research.png
 topics:
   - Biodiversity
+grantYears: "2024"
 ---
