@@ -20,7 +20,7 @@ meetings:
     kind: Journal club
     link: https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1011767
     date: 2027-01-15
-  - date: 2027-01-29
+  - date: 2027-02-19
     ledBy: Cristian and Andrea Thomer
     activity: Joint Lab meeting (DDL + Thomer lab)
     kind: Collaboration
