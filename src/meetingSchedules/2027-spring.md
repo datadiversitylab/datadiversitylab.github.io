@@ -29,3 +29,7 @@ meetings:
     activity: Updates on PhD thesis
     kind: Research talk
 ---
+**Meeting Topics To Be Scheduled**
+
+* Usage of HPC session - Michael
+* Lab server - Cristian
