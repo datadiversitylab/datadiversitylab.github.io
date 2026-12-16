@@ -13,3 +13,4 @@ order: 1
 * The Animal Culture Database has been updated, check it out [here](https://datadiversitylab.github.io/ACDB/)!
 * One of our undergraduate students, Delaney Scott-Martin recently submitted an application to the NSF Graduate Research Fellowship Program. Congratulations Delaney, we know this was a lot of hard work!
 * One of our postdocs, Sarah Gonzalez-Coffin, recently attended a conference as well as submitted an NSF grant! Congratulations on all of your hard work Sarah!
+* One of our postdocs, Sarah Gonazlez-Coffin just had her first book chapter officially published open-access by Cambridge University Press ([linked here](https://www.cambridge.org/gb/universitypress/subjects/psychology/social-psychology/psychological-foundations-climate-solutions-individual-minds-collective-climate-action#contents))! In addition, Sarah's abstract was accepted to the Nature Conservancy's WUSCAN conference meeting in March 2027. Congratulations Sarah!
