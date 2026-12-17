@@ -1,13 +1,61 @@
 {
-  "intro": "Lo que producen los talleres y dónde encontrarlo.",
+  "intro": "Los resultados de los talleres",
   "items": [
     {
-      "title": "Presentaciones y código de los talleres",
+      "title": "Presentacion Dia 1",
       "kind": "Materiales",
-      "description": "Las presentaciones y los scripts de R que usamos en cada taller.",
-      "status": "Próximamente",
+      "description": "Presentacion del dia 1 en MacroData",
+      "status": "",
       "link": "",
-      "file": ""
+      "file": "/assets/documents/macrodata/dia-1.pdf"
+    },
+    {
+      "title": "Presentacion Dia 2",
+      "kind": "Materiales",
+      "file": "/assets/documents/macrodata/dia-2.pdf",
+      "description": "Presentacion del segundo dia en MacroData"
+    },
+    {
+      "title": "Guia participantes",
+      "kind": "Materiales",
+      "file": "/assets/documents/macrodata/07_ficha_participante.pdf",
+      "description": "Hoja de reflexion y datos de participantes, entregada durante el dia 1"
+    },
+    {
+      "title": "Programa final",
+      "kind": "Materiales",
+      "file": "/assets/documents/macrodata/01_programa.pdf",
+      "description": "Programa final con detalles de temas durante cada sesion"
+    },
+    {
+      "title": "Guia R",
+      "kind": "Materiales",
+      "file": "/assets/documents/macrodata/03_guia_r.pdf",
+      "description": "Guia de R entregada a quienes participaron en el evento"
+    },
+    {
+      "title": "Guia git",
+      "kind": "Materiales",
+      "file": "/assets/documents/macrodata/04_guia_git.pdf",
+      "description": "Uso basico de git contextualizado en el curso"
+    },
+    {
+      "title": "Guia Macroevolucion",
+      "kind": "Materiales",
+      "file": "/assets/documents/macrodata/05_guia_macroevolucion.pdf",
+      "description": "Guia basica de analisis macroevolutivos"
+    },
+    {
+      "title": "Guia proyecto final",
+      "file": "/assets/documents/macrodata/02_proyecto.pdf",
+      "kind": "Materiales",
+      "description": "Guia detallada del proyecto final"
+    },
+    {
+      "title": "Mapa del analisis",
+      "kind": "Materiales",
+      "file": "/assets/documents/macrodata/06_mapa_del_analisis.pdf",
+      "description": "Mapa del analisis como guia simplificada para estudiantes"
     },
     {
       "title": "Resultados del proyecto final",
@@ -16,6 +64,18 @@
       "status": "Próximamente",
       "link": "",
       "file": ""
+    },
+    {
+      "title": "Instrucciones equipo MacroData",
+      "kind": "Materiales",
+      "file": "/assets/documents/macrodata/instruccionesequipo.pdf",
+      "description": "Instrucciones internas usadas por Katherine, Natalia, y Cristian"
+    },
+    {
+      "title": "Instrucciones antes del taller",
+      "kind": "Materiales",
+      "description": "Ejemplo del evento en UniNariño",
+      "file": "/assets/documents/macrodata/instruccionesestudiantes_uninariño.pdf"
     }
   ]
 }
