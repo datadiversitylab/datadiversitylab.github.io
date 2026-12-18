@@ -14,8 +14,6 @@ Los talleres terminaron, pero el proyecto sigue. En 2027 vamos a seguir trabajan
 
 Si eres investigador o investigadora y te interesa organizar algo parecido con nosotros, en Colombia o en otro lugar, nos encantaria que nos escribiera :)
 
-
-
-![Equipo macrodata](/assets/images/macrodata/equipo_macrodata.jpg "Equipo macrodata")
+![Equipo macrodata]( "Equipo macrodata")
 
 Abrazos,
