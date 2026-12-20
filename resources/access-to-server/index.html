@@ -346,7 +346,88 @@
 
         <article class="wiki-article">
             <div class="wiki-body">
-                <p>We assembled a guide meant for lab members of the DDL who will be making use of our in-lab server. Follow these steps <strong>in order</strong> to successfully connect to the server and further test out the connection: https://nextcloud.datadiversitylab.synology.me/f/21668.</p>
+                <h1>Using the DDL server</h1>
+<p>We assembled a guide meant for lab members of the DDL who will be making use of our in-lab server. You can access the server using the information in our <a href="https://github.com/datadiversitylab/ddl_server">GitHub repository</a>.</p>
+<p>Originally written by Hector D. Garcia-V. (Lab Manager). Last updated by Cristian Roman in December 2026.</p>
+<h2>Before you start</h2>
+<p>You'll need three things:</p>
+<ul>
+<li>Access to the <a href="https://github.com/datadiversitylab/ddl_server">ddl_server repository</a>. It's private, so ask Cristian to add you.</li>
+<li>The lab password. It's in the lab's password manager. If it hasn't been shared with you, reach out to Cristian.</li>
+<li>A connection to the university network. If you're off campus, connect to the <a href="https://vpn.arizona.edu/">University of Arizona VPN first</a>. If you have trouble setting it up, contact Cristian.</li>
+</ul>
+<p>For simplicity, the server has one shared account for everyone. Work only inside your own folder under Documents (with your name). Check with the lab before running long jobs. Please keep the server clean and organized.</p>
+<h2>Connecting to the server</h2>
+<p>The <a href="https://github.com/datadiversitylab/ddl_server">repository</a> has a file for Windows and a file for Mac or Linux. Download the one for your computer and double-click it (or <code>chmod +x ddl_server_mac.command</code> in Mac). A short menu lets you choose between the terminal, RStudio or Jupyter. Note that the repository also explains what to do the first time you open the file, and how to connect manually if the file doesn't work.</p>
+<h2>Using RStudio Server</h2>
+<p>RStudio runs on the server and opens in your web browser. You don't need RStudio installed on your computer.</p>
+<ol>
+<li>Open the connection file and choose RStudio.</li>
+<li>Enter the lab password. The window will look stuck. That's expected. Leave it open while you work.</li>
+<li>Your browser opens <code>http://localhost:8787</code>. Refresh the page after you enter the password.</li>
+<li>Log in to RStudio with the lab account and password.</li>
+<li>When you finish, close the browser tab and the connection window.</li>
+</ol>
+<p>Your R session stays open on the server, so you can pick up where you left off. Everyone shares this session, so don't leave long analyses running in the console. Use Source as Background Job in RStudio, or run your script with Rscript inside tmux (see below).</p>
+<h2>Using Jupyter</h2>
+<p>Jupyter also runs on the server and opens in your browser.</p>
+<ol>
+<li>Open the connection file and choose Jupyter.</li>
+<li>Enter the lab password and leave the window open.</li>
+<li>Your browser opens <code>http://localhost:8888</code>. Refresh the page after you enter the password.</li>
+<li>Enter the Jupyter password.</li>
+<li>When you finish, close the browser tab and the connection window.</li>
+</ol>
+<p>Each notebook runs on its own, but two people editing the same notebook can overwrite each other's work.</p>
+<h2>Using Git on the server</h2>
+<p>The server is already connected to GitHub through a lab account. You don't need to log in, create a token, or set up SSH keys. All commits made on the server are saved under this account, so add your name to every commit message.</p>
+<p>Working in RStudio:</p>
+<ol>
+<li>Go to File &gt; New Project &gt; Version Control &gt; Git.</li>
+<li>Paste the repository URL from GitHub (green Code button). HTTPS or SSH both work.</li>
+<li>Save the project inside your own folder.</li>
+<li>Open the project. The Git tab appears next to Environment.</li>
+<li>Click Pull before you start working.</li>
+<li>When you're ready to save changes, check the files you want to include and click Commit.</li>
+<li>Write a short message and add your name at the end, for example: <code>Add phylogeny plots</code>.</li>
+<li>Click Push to send your changes to GitHub.</li>
+</ol>
+<p>Working in the terminal:</p>
+<pre><code class="language-bash">git pull
+git add file.R
+git commit -m &quot;Add phylogeny plots&quot;
+git push
+</code></pre>
+<p>Always pull before you start. Don't commit large data files or results (&gt;100 mb), and don't change the Git settings on the server.</p>
+<h2>Keeping jobs running with tmux</h2>
+<p>If you close your terminal or lose your connection, anything running in your SSH session stops. Note that this is not the case for Rstudio server or Jupyter notebooks. tmux prevents this from happening in the ssh session by keeping a given session alive on the server.</p>
+<ul>
+<li>Start a named session: <code>tmux new -s analysis</code></li>
+<li>Run your work inside it.</li>
+<li>To leave without stopping anything, press <code>Ctrl+b</code>, release, then press <code>d</code>. This is called detaching. You can now close the terminal or log out.</li>
+<li>Log back in and reattach: <code>tmux attach -t analysis</code></li>
+<li>To see your open sessions: <code>tmux ls</code></li>
+<li>When the job is done, type <code>exit</code> inside the session to close it.</li>
+</ul>
+<p>Use one session per project and give it a name you'll remember. Everyone shares one account, so everyone can see every session. Only close your own.</p>
+<h2>Running R scripts with Rscript</h2>
+<p>Rscript runs an R script from the command line. It starts R, runs the whole file, and closes R when it's done. We use it because an interactive R session needs you to be there. A script doesn't. Start it inside tmux, detach, and come back when it's finished.</p>
+<ul>
+<li>Run a script: <code>Rscript my_script.R</code></li>
+<li>Keep a record of what the script printed: <code>Rscript my_script.R &gt; my_script.log 2&gt;&amp;1</code></li>
+<li>Check progress by reattaching to your tmux session or by reading the log: <code>tail my_script.log</code></li>
+</ul>
+<p>Nothing will be on your screen when you come back, so have the script save its results with <code>saveRDS()</code> or <code>write.csv()</code>. Test your script on a small subset first. Then run the full analysis.</p>
+<h2>Running Python scripts</h2>
+<p>Python runs a script from the command line the same way Rscript does. It runs the whole file and closes when it's done. Start it inside tmux, detach, and come back when it's finished.</p>
+<ul>
+<li>Run a script: <code>python3 my_script.py</code></li>
+<li>Keep a record of what the script printed: <code>python3 -u my_script.py &gt; my_script.log 2&gt;&amp;1</code></li>
+<li>Follow the log live: <code>tail -f my_script.log</code>. Press <code>Ctrl+c</code> to stop watching. The script keeps running.</li>
+</ul>
+<p>The <code>-u</code> flag matters. Without it, Python holds its output in a buffer, so the log can stay empty for a long time even when the script is running fine.</p>
+<p>Have the script save its results, with <code>to_csv()</code> for tables or <code>pickle</code> for other objects. If your script needs extra packages, create a virtual environment once with <code>python3 -m venv env</code>. Activate it each time with <code>source env/bin/activate</code>, then install what you need with <code>pip install package_name</code>.</p>
+<p>Test your script on a small subset first. Then run the full analysis.</p>
 
             </div>
         </article>
