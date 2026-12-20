@@ -7,8 +7,8 @@ memberBio: Kennedy is a fourth-year undergraduate student worker on the path to
   offering managerial support within and outside of the lab in a variety of
   ways.
 tags:
-  - Current
   - Staff
+  - Former
 linkedin: https://www.linkedin.com/in/kennedy-gezella-3592a7318/
 email: kennedygezella@gmail.com
 image: /assets/images/our-team/kg-headshot-2025.jpg
