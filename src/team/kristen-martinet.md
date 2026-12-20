@@ -17,7 +17,6 @@ memberBio: The goal of Kristen’s research is to develop tools that help
 memberEducation: PhD
 tags:
   - Postdoc
-  - Honorary
   - Former
 email: kmartinet@arizona.edu
 github: kmartinet
