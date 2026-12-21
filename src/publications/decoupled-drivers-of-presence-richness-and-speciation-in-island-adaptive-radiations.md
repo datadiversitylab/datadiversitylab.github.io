@@ -26,6 +26,7 @@ publicationAbstract: "Islands have served as natural laboratories for
   distance-based variables predicted presence. Together, these results show that
   species richness and presence are driven by distinct ecological filters, and
   that island area alone is insufficient to predict biodiversity patterns."
+image: /assets/images/publications/screenshot-2026-12-21-at-4.48.46 pm.png
 webLink: https://www.biorxiv.org/content/10.64898/2026.12.04.771451v1
 outputType: Preprint
 researchAreas:
