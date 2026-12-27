@@ -1,5 +1,5 @@
 ---
-title: "Nextcloud access review"
+title: Nextcloud access review
 order: 13
 ---
 Below, we provide basic information on folder access in accordance with the different membership in the lab’s NextCloud folder. Note that individually owned folders are shared only with the PI unless indicated otherwise. The other folders within a given category will be shared with all of the members in the same group (e.g. Postdocs will also have access to the postdocs folder). If you have any concerns about data privacy, please let the PI knows so relevant adjustments can be implemented. 
@@ -9,7 +9,7 @@ Below, we provide basic information on folder access in accordance with the diff
 
 **General Tips and Tricks**
 
-Files can be deleted from NextCloud. However, deleted files can be generally recovered if needed either by the user or an admin. Backups happen during the first week of every month. Admin personnel can impersonate any user in NextCloud. Please do not use NextCloud to store personal files. You are allowed to create links to share your own folders and files but please do not share files that you have not created without prior (e.g., grants by the PI). When working with OnlyOffice, note that there is a version history associated with each of your files. Use a README.md to create a nice markdown header for your folder. Use any of the apps in NextCloud to enhance your experience with the service (decks for keeping yourself organized, talk for meetings, calendar to check on availability or events). Note that you can sync NextCloud calendar with your calendar app through the caldav link in the app (feel free to check with the PI on this regard).
+Files can be deleted from NextCloud. However, deleted files can be generally recovered if needed either by the user or an admin. Please do not use NextCloud to store personal files. You are allowed to create links to share your own folders and files but please do not share files that you have not created without prior (e.g., grants by the PI). When working with OnlyOffice, note that there is a version history associated with each of your files. Use a README.md to create a nice markdown header for your folder. Use any of the apps in NextCloud to enhance your experience with the service (decks for keeping yourself organized, talk for meetings, calendar to check on availability or events). Note that you can sync NextCloud calendar with your calendar app through the caldav link in the app (feel free to check with the PI on this regard).
 
 
 -----
