@@ -24,7 +24,7 @@ Follow the steps below to set up each one and get started on your project(s). Fo
 **1. Join Mattermost**
 
 - Ask the PI for an invitation if you haven't received one.
-- Log in with your credentials at [https://chat.datadiversitylab.synology.me](https://chat.datadiversitylab.synology.me).
+- Log in with your credentials.
 - Display your full name after you set up your username.
 - (Optional) Download the [Mattermost desktop app](https://mattermost.com/apps/). There's also a phone app.
 - (Optional) Upload a profile picture.
@@ -61,7 +61,7 @@ A group lab meeting will also be scheduled early in the semester. Be ready to sh
 - Make sure that you have reviewed the full lab manual on this website.
 - If you'll work on campus and need access to the lab or office, ask the PI for keys. He'll arrange them with administration.
 - Let the PI know about any resources you need to work on your project without technical difficulties.
-- [Please complete this onboarding form as soon as possible](https://nextcloud.datadiversitylab.synology.me/apps/forms/s/q4Y4QekJqtpA8wSk5Y23Zmw6).
+- Please complete the onboarding form as soon as possible (request it from the PI).
 - Review our [guide for new lab members](https://datadiversitylab.github.io/resources/postdoc-resources/).
 
 
@@ -126,4 +126,4 @@ OnlyOffice is an open-source document editor. We use it instead of Microsoft Off
 
 **10. Complete the onboarding agreement**
 
-Within a week of your onboarding session, fill out the [Onboarding Agreement](https://nextcloud.datadiversitylab.synology.me/apps/forms/s/q4Y4QekJqtpA8wSk5Y23Zmw6).
+Within a week of your onboarding session, fill out the Onboarding Agreement (request it from the PI).
