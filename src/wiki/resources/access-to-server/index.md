@@ -17,7 +17,6 @@ You'll need three things:
 * The lab password. It's in the lab's password manager. If it hasn't been shared with you, reach out to Cristian.
 * A connection to the university network. If you're off campus, connect to the [University of Arizona VPN first](https://vpn.arizona.edu/). If you have trouble setting it up, contact Cristian.
 
-For simplicity, the server has one shared account for everyone. Work only inside your own folder under Documents (with your name). Check with the lab before running long jobs. Please keep the server clean and organized.
 
 ## Connecting to the server
 
