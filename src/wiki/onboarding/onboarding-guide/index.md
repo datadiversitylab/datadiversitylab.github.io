@@ -93,16 +93,7 @@ Keep your GitHub repository up to date at all times.
 
 -----
 
-
-**7. Synology NAS backups**
-
-We back up your data at least once per semester. If you deleted a file on nextcloud, please let the PI know.
-
-
------
-
-
-**8. OnlyOffice**
+**7. OnlyOffice**
 
 OnlyOffice is an open-source document editor. We use it instead of Microsoft Office, and it's built into Nextcloud.
 
@@ -113,7 +104,7 @@ OnlyOffice is an open-source document editor. We use it instead of Microsoft Off
 -----
 
 
-**9. While working on your project**
+**8. While working on your project**
 
 - Stay in regular contact with the PI through Mattermost.
 - Keep your GitHub repository up to date. Work in separate branches when you collaborate.
@@ -124,6 +115,6 @@ OnlyOffice is an open-source document editor. We use it instead of Microsoft Off
 -----
 
 
-**10. Complete the onboarding agreement**
+**9. Complete the onboarding agreement**
 
 Within a week of your onboarding session, fill out the Onboarding Agreement (request it from the PI).
